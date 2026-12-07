@@ -1,6 +1,6 @@
 {
   "name": "autung",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Transform source code, circuits and technical material into Spanish STEM lesson sequences for Moodle.",
   "author": {
     "name": "Autung",
