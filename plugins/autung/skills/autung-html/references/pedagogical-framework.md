@@ -3,7 +3,7 @@
 Reduce cognitive load by:
 
 - Presenting one idea at a time.
-- Breaking procedures into clear, ordered steps without a fixed four-step cap.
+- Breaking procedures into clear, ordered steps.
 - Chunking information.
 
 Motivate learners by:
@@ -14,7 +14,7 @@ Motivate learners by:
 
 Structure each lesson using the canonical Autung sections:
 
-1. `Conexión con el mundo real` — activate prior knowledge and real-world context.
-2. `Introducción técnica` — explicit technical explanation and reference.
-3. `Exploración guiada` — step-by-step guided practice.
-4. `Desafío práctico` — applied challenge and assessment task, followed by `Cierre y reflexión` and `Verificación docente`.
+1. `Conexión con el Mundo Real` — activate prior knowledge and real-world context.
+2. `Introducción Técnica` — explicit technical explanation and reference.
+3. `Exploración Guiada` — step-by-step guided practice.
+4. `Desafío Práctico` — applied challenge and assessment task, followed by `¡Lo lograste!` and `Lista de Verificación para el Docente`.

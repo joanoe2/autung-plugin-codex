@@ -75,13 +75,13 @@ Read and follow: `skills/autung-curriculum-planner/SKILL.md`
 
 Write `curriculum-map.md` in the planner's curriculum format, using the unit template that applies to the course. For each numbered lesson, connect the objective to an activity, time allocation, assessment task, expected evidence, and success criteria. For linear primaria/bachillerato sequences, map a cumulative formative checkpoint inside every even-numbered lesson (02, 04, 06, ...) for the preceding pair; keep it within that class period and do not add sessions.
 
-Then write the complete lessons **one at a time, in plan order**, as `drafts/lesson-NN.md` (01, 02, …). Each draft contains the Spanish instructions students will follow, the source examples they need, and the assessment the teacher will use, organized under the exact canonical headings: `Antes de clase` (when planned), `Objetivos`, `Materiales`, `1. Conexión con el mundo real`, `2. Introducción técnica`, `3. Exploración guiada`, `4. Desafío práctico`, `Punto de control` (in even-numbered lessons within the existing class period), `Cierre y reflexión`, and `Verificación docente`. A hands-on circuit lesson names the materials for that session, points students to the relevant diagram, gives assembly and inspection steps, and explains what to observe and record during a test. Use only connections and operating conditions supported by the source; unresolved details can still support diagram-reading activities. Check that each lesson fits the class period and builds on earlier lessons before drafting the next.
+Then write the complete lessons **one at a time, in plan order**, as `drafts/lesson-NN.md` (01, 02, …). Each draft contains the Spanish instructions students will follow, the source examples they need, and the assessment the teacher will use, organized under the exact canonical headings: `Antes de clase` (when planned), `¿Qué vas a lograr?`, `Materiales`, `1. Conexión con el Mundo Real`, `2. Introducción Técnica`, `3. Exploración Guiada`, `4. Desafío Práctico`, `Punto de control` (in even-numbered lessons within the existing class period), `¡Lo lograste!`, and `Lista de Verificación para el Docente`. A hands-on circuit lesson names the materials for that session, points students to the relevant diagram, gives assembly and inspection steps, and explains what to observe and record during a test. Use only connections and operating conditions supported by the source; unresolved details can still support diagram-reading activities. Check that each lesson fits the class period and builds on earlier lessons before drafting the next.
 
 ### Step 4: Format the Drafts for Moodle
 
 Read and follow: `skills/autung-html/SKILL.md`
 
-Format each completed draft as the matching `lessons/lesson-NN.html` in the Autung Moodle template. Preserve the canonical section titles (`Antes de clase`, `Objetivos`, `Materiales`, `Conexión con el mundo real`, `Introducción técnica`, `Exploración guiada`, `Desafío práctico`, `Cierre y reflexión`, `Verificación docente`, plus `Punto de control` in even-numbered lessons), objective, activities, assessment, success criteria, and source details: diagram labels and connections, materials and units, and any supplied blocks or code. Keep the diagram or its relevant connection details accessible where students need them. Send substantive gaps back to the planner.
+Format each completed draft as the matching `lessons/lesson-NN.html` in the Autung Moodle template. Preserve the canonical section titles (`Antes de clase`, `¿Qué vas a lograr?`, `Materiales`, `Conexión con el Mundo Real`, `Introducción Técnica`, `Exploración Guiada`, `Desafío Práctico`, `¡Lo lograste!`, `Lista de Verificación para el Docente`, plus `Punto de control` in even-numbered lessons), objective, activities, assessment, success criteria, and source details: diagram labels and connections, materials and units, and any supplied blocks or code. Keep the diagram or its relevant connection details accessible where students need them. Send substantive gaps back to the planner.
 
 ### Step 5: Judge the Completed Lessons
 
@@ -120,7 +120,7 @@ For Preescolar, use the local skill at
 `skills/preescolar-ui/SKILL.md` instead of Steps 1-4 above. It reuses
 this project's Autung visual brand but generates `cuento.html`, `actividad-semana1.html`,
 and `actividad-semana2.html` following the validated Preescolar structure, not the
-≤4-sections×≤4-steps template. Open the run log in Step 0. In Step 5, judge those three
+primaria/bachillerato lesson template. Open the run log in Step 0. In Step 5, judge those three
 pages against the preschool skill's output contract. Close the run log in the Post-Step.
 
 ## Execution Reminders
