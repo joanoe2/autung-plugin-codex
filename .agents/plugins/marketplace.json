@@ -1,0 +1,20 @@
+{
+  "name": "autung",
+  "interface": {
+    "displayName": "Autung"
+  },
+  "plugins": [
+    {
+      "name": "autung",
+      "source": {
+        "source": "local",
+        "path": "./plugins/autung"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Education"
+    }
+  ]
+}

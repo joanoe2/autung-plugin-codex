@@ -1,0 +1,25 @@
+{
+  "name": "autung",
+  "version": "1.0.0",
+  "description": "Transform source code, circuits and technical material into Spanish STEM lesson sequences for Moodle.",
+  "author": {
+    "name": "Autung",
+    "url": "https://github.com/joanoe2/autung-plugin-codex"
+  },
+  "repository": "https://github.com/joanoe2/autung-plugin-codex",
+  "keywords": ["education", "stem", "robotics", "curriculum", "moodle", "espanol"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Autung Lesson Pipeline",
+    "shortDescription": "Turn source material into Spanish STEM lesson sequences for Moodle.",
+    "longDescription": "Six-step pipeline that decomposes code, circuits and technical documents, adapts them to the learners, plans and drafts numbered lessons in Spanish, formats them for Moodle, and verifies them before delivery. Includes the preschool story plus rotating weekly stations track.",
+    "developerName": "Autung",
+    "category": "Education",
+    "capabilities": ["Interactive", "Write"],
+    "defaultPrompt": [
+      "Convierte este código en una secuencia de clases en español para Moodle.",
+      "Analiza este circuito y crea la unidad completa con lecciones y evaluación.",
+      "Genera el cuento y las actividades semanales de preescolar en español."
+    ]
+  }
+}
