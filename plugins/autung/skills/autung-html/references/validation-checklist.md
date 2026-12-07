@@ -1,15 +1,15 @@
 # Final Validation
 
-Verify:
+Verify each output against the draft and the Autung style reference:
 
-- Header present.
-- Objectives included.
-- Materials use cards.
-- Maximum four sections.
-- Maximum four steps per section.
-- Multimedia preserved.
-- Reflection prompts included.
-- Closure included.
-- Teacher checklist included.
-- Moodle compatibility maintained.
-- Every text color is paired with a background that keeps it readable (no light text — e.g. `white`, `#fff` — without a dark background on the same or ancestor element). Check `<pre>`/code blocks specifically.
+- One complete HTML fragment with exactly one styled outer wrapper; palette, dotted aqua canvas, and typography match `design-system.md`.
+- Header has the Autung School label, lesson title, and duration; colors and contrast are legible.
+- Objectives and material quantities are present; materials use responsive white cards.
+- Sections and procedural steps follow the approved plan. Do not enforce the old four-section/four-step cap or omit content to fit it.
+- Technical references preserve every supplied label, connection, value, unit, code line, diagram, and warning.
+- Pre-class material appears only when planned; all iframe URLs are supplied by the source, unchanged, titled, and responsive.
+- Assessment evidence, closure, and teacher checklist are aligned with the draft; include the assessment embed only when provided.
+- Images have descriptive alt text and captions; tables/code remain readable; text/background contrast is accessible.
+- Inline styles only: no CSS classes, `<style>` blocks, external stylesheets, or JavaScript.
+- No fabricated media, no copied lesson-specific details from the reference example, no Markdown fences, and no unresolved template placeholders.
+
