@@ -40,8 +40,8 @@ Write one Spanish report at `output/verification-report.md`. All paths below are
 
 ### Primaria and Bachillerato HTML Quality
 
-- [ ] Each lesson has a header, objectives, materials, numbered sections, closure and teacher checklist; include prerequisites when established or planned. «Antes de clase» appears only when planned.
-- [ ] Section count, order, numbering and titles match the approved map and draft exactly; do not impose a four-section/four-step cap.
+- [ ] Each lesson uses the exact canonical section headings in order: `Antes de clase` (only when planned), `Objetivos`, `Materiales`, `1` `Conexión con el mundo real`, `2` `Introducción técnica`, `3` `Exploración guiada`, `4` `Desafío práctico`, `Punto de control` (in even-numbered lessons), `Cierre y reflexión`, and `Verificación docente`. Include prerequisites when established or planned.
+- [ ] Reject custom or legacy section titles (such as «¿Qué vas a lograr?», «¡Lo lograste!», or «Lista de Verificación para el Docente»); treat renamed or missing canonical sections as a blocking FAIL.
 - [ ] Preserve every planned step; there is no fixed maximum number of steps per section.
 - [ ] Emojis are meaningful and restrained; there is no numeric minimum.
 - [ ] Every even-numbered lesson has its planned checkpoint card, with pair, task, time, evidence and success criteria intact.

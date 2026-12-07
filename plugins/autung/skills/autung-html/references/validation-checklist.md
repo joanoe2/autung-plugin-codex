@@ -4,8 +4,8 @@ Verify each output against the draft and the Autung style reference:
 
 - One complete HTML fragment with exactly one styled outer wrapper; palette, dotted aqua canvas, and typography match `design-system.md`.
 - Header has the Autung School label, lesson title, and duration; colors and contrast are legible.
-- Objectives and material quantities are present; materials use responsive white cards.
-- Sections and procedural steps follow the approved plan without a four-section/four-step cap. Preserve the exact count, order, numbering, and title text of numbered sections from the curriculum map and draft; do not rename, merge, split, add, or omit sections. Return plan/draft mismatches to the planner.
+- Canonical section headings appear with their exact names and order: `Antes de clase` (only when planned), `Objetivos`, `Materiales`, `Conexión con el mundo real` (section 1), `Introducción técnica` (section 2), `Exploración guiada` (section 3), `Desafío práctico` (section 4), `Punto de control` (in even-numbered lessons), `Cierre y reflexión`, and `Verificación docente`.
+- Do not accept legacy or invented headings such as «¿Qué vas a lograr?», «¡Lo lograste!», «Lista de Verificación para el Docente», or custom numbered section titles. Procedural steps follow the approved plan without a four-step cap.
 - Technical references preserve every supplied label, connection, value, unit, code line, diagram, and warning.
 - Pre-class material appears only when planned; all iframe URLs are supplied by the source, unchanged, titled, and responsive.
 - Assessment evidence, closure, and teacher checklist are aligned with the draft; include the assessment embed only when provided.
