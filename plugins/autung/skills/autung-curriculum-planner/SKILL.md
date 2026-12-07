@@ -198,6 +198,12 @@ After learning.
 Artifacts collected during the program.
 
 In the pipeline map, identify each assessment by lesson number under the applicable Assessment Strategy heading. Write the concrete prompt the learner will perform, the evidence they will show or submit, and the observable criteria used to judge it. For example: «Con el programa dado, predice qué mostrará la pantalla para dos entradas y compruébalo. Entrega tus predicciones y resultados. En cada caso, señala qué condición explica la salida». Adapt the task to the actual source and learner profile.
+### Formative checkpoint after every pair
+
+For each numbered primaria/bachillerato momento, count planned lessons from 01. At the end of each completed pair, add a formative checkpoint inside the second lesson of that pair (02, 04, 06, ...). It covers key objectives taught in the preceding two classes. Keep it within that lesson's existing period; do not add a class or a separate lesson deliverable. A sequence shorter than two lessons has no checkpoint; an unpaired final lesson has none unless the approved plan calls for a separate final assessment.
+
+Include one learner-facing task, allocated minutes, expected evidence, observable success criteria, and a teacher follow-up or reteach decision if criteria are not met. Record it in the even-numbered lesson's `Assessment Strategy` entry in `curriculum-map.md` and as a distinct Spanish `Punto de control` section in that lesson's draft. Do not apply this numbered-lesson rule to the Preescolar cuento/station branch unless requested.
+
 
 ---
 
@@ -378,6 +384,8 @@ Mini Project:
 # Standard Unit Template: 9-Class Project Block
 
 For Autung's regular course structure, a curriculum unit is built from a **fixed 9-class block**: 6 classes of Robótica followed by 3 classes of an Informática track. Use this template as the default project progression (replacing the generic Mini Project → Mini Project → Integrated Project → Final Project scaffold from Step 4) whenever the request is for a standard Autung course unit, unless the user explicitly asks for a different structure.
+Checkpoint placements for this nine-class block: inside Classes 2, 4, 6, and 8, each covering the preceding pair. These checks use the existing class period and do not add sessions.
+
 
 ## Block A — Robótica (Clases 1-6)
 
@@ -463,7 +471,7 @@ When this template is used:
 
 ## Handoff Package
 
-1. Write `output/curriculum-map.md` in Spanish using the Curriculum Blueprint format above. Within each unit, list the lessons in final teaching order with two-digit numbers starting at 01 for the momento. Link each number to its source chunk, objective, prerequisites and assessment. Retain the competencies, project roadmap, technologies and assigned Informática track where applicable.
-2. Once the map is complete, write one full Spanish Markdown lesson per planned number, in order, at `output/drafts/lesson-NN.md`. Write directly to the learner: give the objective, prerequisites and materials, explain the concept, work through the source example, guide practice and close with reflection. Include the mapped learner task, its success criteria and expected evidence, plus aligned teacher checklist indicators. Carry through the blueprint's supports and any planned «Antes de clase» activity with video placeholder and preparation material.
+1. Write `output/curriculum-map.md` in Spanish using the Curriculum Blueprint format above. Within each unit, list lessons in final teaching order with two-digit numbers starting at 01 for the momento. Link each number to its source chunk, objective, prerequisites and assessment. For every even-numbered lesson (02, 04, 06, ...), map the checkpoint for that lesson and the preceding class, including the task, time, evidence, and success criteria. Retain the competencies, project roadmap, technologies and assigned Informática track where applicable.
+2. Once the map is complete, write one full Spanish Markdown lesson per planned number, in order, at `output/drafts/lesson-NN.md`. Write directly to the learner: give the objective, prerequisites and materials, explain the concept, work through the source example, guide practice and close with reflection. Include the mapped learner task, its success criteria and expected evidence, plus aligned teacher checklist indicators. In each even-numbered lesson, add a distinct `Punto de control` section for the preceding pair, with allocated minutes, learner task, evidence and criteria; keep it within the planned period, not as an extra class. Carry through the blueprint's supports and any planned «Antes de clase» activity with video placeholder and preparation material.
 3. For each diagram-based task, direct learners to the exact page and figure. Work through a relevant labeled connection, then give a concrete task, what to record or show, and how to check it against the source. Use the actual BOM quantities, values and units relevant to the activity when supplied. For mixed inputs, connect the hardware example to its verified block stack or Python lines. Keep Python text, indentation, identifiers and comments intact. Preserve block labels, inputs, order, nesting and supplied visuals. A document-only lesson needs no invented program. Write the worked example, timed practice and assessment in full; a list of topics or instructions for a future author is an incomplete draft.
 4. Pass the numbered drafts and map to `autung-html`. All paths above refer to the current momento's output folder; for a multi-momento run, keep each set together.

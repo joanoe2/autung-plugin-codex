@@ -28,6 +28,7 @@ Write one Spanish report at `output/verification-report.md`. All paths below are
 - [ ] Confirm that a blocking ambiguity has a focused question and that no activity or assessment relies on the unresolved fact. Treat an invented technical specification or unsafe instruction as a blocking finding. Assess unaffected work on its own evidence.
 - [ ] Check that prerequisites are taught before use or established as prior knowledge. Compare task difficulty, vocabulary, scaffolding and expected autonomy with the age and learner profile.
 - [ ] For each lesson, compare the mapped assessment with the draft and rendered HTML. Can the learner carry out the task as written and show the expected evidence? Do the observable criteria measure the stated objective?
+- [ ] In each numbered primaria/bachillerato momento, verify a checkpoint is mapped, drafted and rendered in every even-numbered lesson (02, 04, 06, ...). It must assess the preceding pair and retain the same task, allocated time, evidence and criteria across the map, draft and HTML. A missing or changed checkpoint is a blocking FAIL; do not expect an extra lesson or a checkpoint after an unpaired final lesson.
 - [ ] Require a teachable lesson in both formats: the learner can locate the source, follow the worked example, complete the practice in the allotted time and respond to the assessment. A topic outline or directions for a future author in place of a complete lesson is a blocking finding.
 - [ ] Check source examples against the draft and displayed HTML: Python text and indentation, block labels, values, order and nesting. Compare the draft's explanations, steps, supports, media and assessment with the page for loss or changes in meaning.
 
@@ -39,10 +40,11 @@ Write one Spanish report at `output/verification-report.md`. All paths below are
 
 ### Primaria and Bachillerato HTML Quality
 
-- [ ] Each lesson has a header, objectives, prerequisites, materials, sections, closure and a teacher checklist. «Antes de clase» with a video placeholder and preparation material appears only in lessons with planned pre-class work, and in every such lesson.
-- [ ] Each lesson has no more than four main sections.
-- [ ] Each section has no more than four steps.
-- [ ] Each lesson uses at least 50 emojis.
+- [ ] Each lesson has a header, objectives, materials, numbered sections, closure and teacher checklist; include prerequisites when established or planned. «Antes de clase» appears only when planned.
+- [ ] Section count, order, numbering and titles match the approved map and draft exactly; do not impose a four-section/four-step cap.
+- [ ] Preserve every planned step; there is no fixed maximum number of steps per section.
+- [ ] Emojis are meaningful and restrained; there is no numeric minimum.
+- [ ] Every even-numbered lesson has its planned checkpoint card, with pair, task, time, evidence and success criteria intact.
 - [ ] Inline styles are used; no CSS classes or JavaScript.
 
 ### Preescolar

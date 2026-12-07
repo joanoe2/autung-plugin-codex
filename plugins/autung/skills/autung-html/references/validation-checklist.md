@@ -9,6 +9,7 @@ Verify each output against the draft and the Autung style reference:
 - Technical references preserve every supplied label, connection, value, unit, code line, diagram, and warning.
 - Pre-class material appears only when planned; all iframe URLs are supplied by the source, unchanged, titled, and responsive.
 - Assessment evidence, closure, and teacher checklist are aligned with the draft; include the assessment embed only when provided.
+- For every even-numbered lesson in a numbered sequence, include the mapped checkpoint card in that lesson's existing period; preserve the pair, task, time, evidence, and success criteria. Do not add a separate class.
 - Images have descriptive alt text and captions; tables/code remain readable; text/background contrast is accessible.
 - Inline styles only: no CSS classes, `<style>` blocks, external stylesheets, or JavaScript.
 - No fabricated media, no copied lesson-specific details from the reference example, no Markdown fences, and no unresolved template placeholders.

@@ -73,21 +73,21 @@ Use the analysis to propose an age-appropriate sequence in `learning-blueprint.m
 
 Read and follow: `skills/autung-curriculum-planner/SKILL.md`
 
-Write `curriculum-map.md` in the planner's curriculum format, using the unit template that applies to the course. For each numbered lesson, connect the objective to an activity, time allocation, assessment task, expected evidence, and success criteria.
+Write `curriculum-map.md` in the planner's curriculum format, using the unit template that applies to the course. For each numbered lesson, connect the objective to an activity, time allocation, assessment task, expected evidence, and success criteria. For linear primaria/bachillerato sequences, map a cumulative formative checkpoint inside every even-numbered lesson (02, 04, 06, ...) for the preceding pair; keep it within that class period and do not add sessions.
 
-Then write the complete lessons **one at a time, in plan order**, as `drafts/lesson-NN.md` (01, 02, …). Each draft contains the Spanish instructions students will follow, the source examples they need, and the assessment the teacher will use. A hands-on circuit lesson names the materials for that session, points students to the relevant diagram, gives assembly and inspection steps, and explains what to observe and record during a test. Use only connections and operating conditions supported by the source; unresolved details can still support diagram-reading activities. Check that each lesson fits the class period and builds on earlier lessons before drafting the next.
+Then write the complete lessons **one at a time, in plan order**, as `drafts/lesson-NN.md` (01, 02, …). Each draft contains the Spanish instructions students will follow, the source examples they need, and the assessment the teacher will use. Each even-numbered lesson includes a distinct `Punto de control` section with its task, allocated time, evidence and criteria, within the existing class period. A hands-on circuit lesson names the materials for that session, points students to the relevant diagram, gives assembly and inspection steps, and explains what to observe and record during a test. Use only connections and operating conditions supported by the source; unresolved details can still support diagram-reading activities. Check that each lesson fits the class period and builds on earlier lessons before drafting the next.
 
 ### Step 4: Format the Drafts for Moodle
 
 Read and follow: `skills/autung-html/SKILL.md`
 
-Format each completed draft as the matching `lessons/lesson-NN.html` in the Autung Moodle template. Preserve the objective, activities, assessment, success criteria, and source details: diagram labels and connections, materials and units, and any supplied blocks or code. Keep the diagram or its relevant connection details accessible where students need them. Send substantive gaps back to the planner.
+Format each completed draft as the matching `lessons/lesson-NN.html` in the Autung Moodle template. Preserve the objective, activities, assessment, success criteria, checkpoint card in even-numbered lessons, and source details: diagram labels and connections, materials and units, and any supplied blocks or code. Keep the diagram or its relevant connection details accessible where students need them. Send substantive gaps back to the planner.
 
 ### Step 5: Judge the Completed Lessons
 
 Read and follow: `skills/autung-verification/SKILL.md`
 
-After all HTML lessons are ready, compare each one against the human's source, age-adapted blueprint, numbered plan, assessment, and draft. Issue one `verification-report.md` per momento with a PASS, WARN, or FAIL verdict. Identify the affected lesson, evidence, and responsible stage for each finding. Return failures for correction, regenerate affected downstream artifacts, and recheck before delivery.
+After all HTML lessons are ready, compare each one against the human's source, age-adapted blueprint, numbered plan, assessment, checkpoint placements, and draft. Verify that every even-numbered lesson contains its planned checkpoint in the map, draft, and HTML. Issue one `verification-report.md` per momento with a PASS, WARN, or FAIL verdict. Identify the affected lesson, evidence, and responsible stage for each finding. Return failures for correction, regenerate affected downstream artifacts, and recheck before delivery.
 
 ### Post-Step: Close Log
 

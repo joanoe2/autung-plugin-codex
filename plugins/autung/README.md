@@ -9,7 +9,7 @@ Runs the six-step Autung pipeline from `AGENTS.md`:
 1. **Observability** — opens run logs in `logs/` (`autung-observability`).
 2. **Decompose** — analyzes symbols, concepts, prerequisites and circuit details (`autung-curriculum-decomposer`).
 3. **Design** — adapts sequence, scaffolding and evidence to the learners (`autung-psychopedagogy-designer`).
-4. **Plan + draft** — writes `curriculum-map.md` and numbered lessons one at a time (`autung-curriculum-planner`).
+4. **Plan + draft** — writes `curriculum-map.md` and numbered lessons one at a time; adds an in-class formative checkpoint after each pair of lessons (02, 04, 06, ...) without adding sessions.
 5. **Format for Moodle** — converts drafts to `lessons/lesson-NN.html` (`autung-html`).
 6. **Judge** — issues `verification-report.md` before delivery (`autung-verification`).
 
