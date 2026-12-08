@@ -30,7 +30,7 @@ y lenguaje accesible para estudiantes de 6-16 años. Compatible con el editor Ti
 ## CONTENEDOR PRINCIPAL (OBLIGATORIO — no modificar)
 
 ```html
-<div style="font-family: 'Segoe UI', system-ui, -apple-system, sans-serif; max-width: 1024px; margin: 0 auto; padding: 20px; line-height: 1.6; color: #2d3748; background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%); border-radius: 20px;">
+<div style="font-family: Poppins, sans-serif; max-width: 1024px; margin: 0 auto; padding: 20px; line-height: 1.6; color: #2d3748; background: linear-gradient(135deg, #ecfdf5 0%, #d1fae5 100%); border-radius: 20px;">
   <!-- CONTENIDO AQUÍ -->
 </div>
 ```
@@ -84,11 +84,11 @@ Todo el contenido va dentro de este contenedor.
 
 ```html
 <!-- Inline -->
-<code style="background: #e6f7f7; color: #12c9cc; padding: 2px 6px; border-radius: 4px; font-family: 'Courier New', monospace; font-size: 13px;">print()</code>
+<code style="background: #e6f7f7; color: #12c9cc; padding: 2px 6px; border-radius: 4px; font-family: Poppins, sans-serif; font-size: 13px;">print()</code>
 
 <!-- Bloque -->
-<div style="background: #263238; color: #aed581; padding: 15px; border-radius: 8px; overflow-x: auto; margin: 15px 0; border-left: 4px solid #12c9cc; font-family: 'Courier New', monospace; font-size: 13px; line-height: 1.6;">
-<pre style="margin: 0; white-space: pre-wrap; word-wrap: break-word;">
+<div style="background: #263238; color: #aed581; padding: 15px; border-radius: 8px; overflow-x: auto; margin: 15px 0; border-left: 4px solid #12c9cc; font-family: Poppins, sans-serif; font-size: 13px; line-height: 1.6;">
+<pre style="margin: 0; white-space: pre-wrap; word-wrap: break-word; font-family: Poppins, sans-serif;">
 # Comentario
 x = 10
 print(x)

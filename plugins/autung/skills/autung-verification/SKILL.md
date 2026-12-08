@@ -7,13 +7,14 @@ description: Use this skill at the end of the Autung lesson pipeline to check ea
 
 ## Purpose
 
-Check every lesson of a momento for three things only:
+Check every lesson of a momento for four things only:
 
 1. Appropriate language.
 2. Correct section names and order.
 3. Correct section counts.
+4. Font and palette: Poppins everywhere, and only colors from the closed palette in `references/design-system.md`.
 
-Do not check anything else: source fidelity, prerequisites, assessments, emoji use, styling, file names, or the run log.
+Do not check anything else: source fidelity, prerequisites, assessments, emoji use, file names, or the run log.
 
 ## When to Run
 
@@ -51,6 +52,12 @@ A renamed, misspelled, missing, extra, or out-of-order section is a FAIL. Legacy
 
 - Each lesson has exactly nine sections.
 - Each section appears exactly once per lesson.
+
+### 4. Font and Palette
+
+- Every `font-family` names `Poppins` followed by `sans-serif`. Any other family (`Segoe UI`, `Courier New`, `monospace`, `system-ui`, `-apple-system`) is a FAIL.
+- Every `<pre>` and `<code>` declares `font-family: Poppins, sans-serif`.
+- Every color in a `style` attribute appears in the closed palette in `references/design-system.md`. Any other color is a FAIL.
 
 ### Preescolar
 
