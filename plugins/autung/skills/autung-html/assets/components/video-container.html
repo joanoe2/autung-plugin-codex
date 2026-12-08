@@ -1,12 +1,6 @@
-<!-- Video Container Component -->
-<div style="overflow:hidden; border-radius:12px; box-shadow:0 10px 20px rgba(0,0,0,0.1); margin:20px 0;">
-
-    {{iframe}}
-
-    <div style="background:#f0f9f9; padding:10px; text-align:center;">
-
-        🎬 {{caption}}
-
-    </div>
-
+<div style="margin: 20px 0;">
+  <p style="text-align: center; color: #045f63; background: rgba(18, 201, 204, 0.2); padding: 12px; border-radius: 16px; font-weight: 800;">{{video_title}}</p>
+  <iframe src="{{video_url}}" title="{{video_title}}" loading="lazy" allowfullscreen="allowfullscreen"
+    style="display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 18px; border: 2px solid #12c9cc; box-sizing: border-box;"></iframe>
+  <p>{{caption}}</p>
 </div>

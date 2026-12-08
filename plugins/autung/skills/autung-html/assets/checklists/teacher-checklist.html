@@ -1,18 +1,13 @@
-<!-- Teacher Checklist Component: section "Observación docente" -->
-<div style="background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%); border-radius: 20px; padding: 35px 30px; margin-top: 30px;">
-
-    <h2 style="color:white; text-align:center;">
-        Observación docente
-    </h2>
-
-    <p style="text-align:center; color:#94a3b8;">
-        Tema: {{lesson_title}}
-    </p>
-
-    {{conceptual_items}}
-
-    {{procedural_items}}
-
-    {{attitudinal_items}}
-
-</div>
+<p style="text-align: center; color: #12c9cc;">{{lesson_title}}</p>
+<h3 style="color: #ffdf40;">Dimensión conceptual</h3>
+<ul style="font-size: 14px; line-height: 1.7;">
+  {{conceptual_items}}
+</ul>
+<h3 style="color: #12c9cc;">Dimensión procedimental</h3>
+<ul style="font-size: 14px; line-height: 1.7;">
+  {{procedural_items}}
+</ul>
+<h3 style="color: #c8cd54;">Dimensión actitudinal</h3>
+<ul style="font-size: 14px; line-height: 1.7; margin-bottom: 0;">
+  {{attitudinal_items}}
+</ul>

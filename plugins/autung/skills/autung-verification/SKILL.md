@@ -1,20 +1,13 @@
 ---
 name: autung-verification
-description: Use this skill at the end of the Autung lesson pipeline to check each momento's lessons for appropriate Spanish language, exact canonical section names and order, and correct section counts.
+description: Use this skill at the end of the Autung lesson pipeline to check each momento’s lessons for Spanish, section names, order and counts, and the Moodle font and palette for primaria and bachillerato HTML.
 ---
 
 # Verification Skill
 
 ## Purpose
 
-Check every lesson of a momento for four things only:
-
-1. Appropriate language.
-2. Correct section names and order.
-3. Correct section counts.
-4. Font and palette: Poppins everywhere, and only colors from the closed palette in `references/design-system.md`.
-
-Do not check anything else: source fidelity, prerequisites, assessments, emoji use, file names, or the run log.
+Check appropriate Spanish, exact section names and order, and section counts. For primaria and bachillerato HTML, also check the font and palette specified by the Moodle design system.
 
 ## When to Run
 
@@ -34,30 +27,29 @@ Write one Spanish report at `output/verification-report.md`. For several momento
 
 ### 2. Section Names and Order (Primaria and Bachillerato)
 
-Each lesson's draft (`drafts/lesson-NN.md`) and HTML (`lessons/lesson-NN.html`) must contain these nine sections, spelled exactly as written and in this order:
+Each lesson’s draft (`drafts/lesson-NN.md`) and HTML (`lessons/lesson-NN.html`) must contain these nine sections, spelled exactly as written and in this order:
 
-1. `Antes de clase`
+1. `Antes de clase (videos)`
 2. `Objetivos`
 3. `Materiales`
-4. `Conexión con el mundo real`
-5. `Introducción técnica`
-6. `Exploración guiada`
-7. `Desafío práctico`
-8. `Camino de aprendizaje`
+4. `1. Conexión con el mundo real`
+5. `2. Introducción técnica`
+6. `3. Exploración guiada`
+7. `4. Desafío práctico`
+8. `5. Cierre y reflexión`
 9. `Observación docente`
 
-A renamed, misspelled, missing, extra, or out-of-order section is a FAIL. Legacy names count as renamed sections.
+In Markdown, the numeric prefixes 1–5 are part of the headings. In HTML, read the numeric badge and nearby title inside the same `h2` as one heading. Normalize whitespace between the badge and the title. Check the number, punctuation and words. The lesson title (`h1`) and headings inside a section do not count as sections. A renamed, misspelled, missing, extra or out-of-order section is a FAIL.
 
 ### 3. Section Counts (Primaria and Bachillerato)
 
 - Each lesson has exactly nine sections.
 - Each section appears exactly once per lesson.
 
-### 4. Font and Palette
+### 4. Font and Palette (Primaria and Bachillerato HTML)
 
-- Every `font-family` names `Poppins` followed by `sans-serif`. Any other family (`Segoe UI`, `Courier New`, `monospace`, `system-ui`, `-apple-system`) is a FAIL.
-- Every `<pre>` and `<code>` declares `font-family: Poppins, sans-serif`.
-- Every color in a `style` attribute appears in the closed palette in `references/design-system.md`. Any other color is a FAIL.
+- Follow [the Moodle design system](../autung-html/references/design-system.md) for the font stack and code font. The root declares the lesson stack. Code uses the approved monospace font.
+- Every inline color, including gradient and shadow colors, belongs to the palette. Ignore whitespace inside `rgba()` when comparing values.
 
 ### Preescolar
 
@@ -88,6 +80,6 @@ For `cuento.html`, `actividad-semana1.html`, and `actividad-semana2.html`, check
 ## Rules
 
 - Verdict PASS when every check passes. Otherwise FAIL.
-- Each finding names the file, the wrong section name, count, or phrase, and what it should be.
-- Route each finding to the stage that produced it: planner for `drafts/`; HTML formatter (`autung-html`) for `lessons/*.html` section names, order, counts, and rendered language; `preescolar-ui` for Preescolar.
+- Each finding names the file, the section name, count, phrase, font or color that failed, and the required correction.
+- Route each finding to the stage that produced it: planner for `drafts/`; HTML formatter (`autung-html`) for `lessons/*.html` section names, order, counts, rendered language, font or palette; `preescolar-ui` for Preescolar.
 - Return every FAIL to its stage, regenerate the affected artifacts, and rerun these checks on the affected lessons before delivery.

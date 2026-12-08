@@ -68,6 +68,8 @@ Read and follow: `skills/autung-curriculum-planner/SKILL.md`
 
 Write `curriculum-map.md` in the planner's curriculum format, using the unit template that applies to the course. For each numbered lesson, connect the objective to an activity, time allocation, assessment task, expected evidence, and success criteria.
 
+Before drafting the lessons, render `curriculum-plan.html` from that map with the template for the approved educational level. Bachillerato, Media General, and Secundaria use the institutional matrix and detailed course plan. Primaria uses its project planning template and also produces `pedagogical-objectives.html` with its separate objectives template.
+
 Then write the complete lessons **one at a time, in plan order**, as `drafts/lesson-NN.md` (01, 02, …). Each draft contains the Spanish instructions students will follow, the source examples they need, and the assessment the teacher will use. A hands-on circuit lesson names the materials for that session, points students to the relevant diagram, gives assembly and inspection steps, and explains what to observe and record during a test. Use only connections and operating conditions supported by the source; unresolved details can still support diagram-reading activities. Check that each lesson fits the class period and builds on earlier lessons before drafting the next.
 
 ### Step 4: Format the Drafts for Moodle
@@ -80,7 +82,7 @@ Format each completed draft as the matching `lessons/lesson-NN.html` in the Autu
 
 Read and follow: `skills/autung-verification/SKILL.md`
 
-After all HTML lessons are ready, check each lesson's draft and HTML for three things only: Spanish language appropriate for the learners, exact canonical section names and order, and correct section counts. Issue one `verification-report.md` per momento with a PASS or FAIL verdict. Route each failure to its responsible stage, regenerate the affected artifacts, and recheck before delivery.
+After all HTML lessons are ready, check each lesson’s draft and HTML for Spanish appropriate for the learners, exact canonical section names and order, and correct section counts. For primaria and bachillerato HTML, check the Moodle font and palette as defined by the verification skill. Issue one `verification-report.md` per momento with a PASS or FAIL verdict. Route each failure to its responsible stage, regenerate the affected artifacts, and recheck before delivery.
 
 ## Output
 
@@ -91,6 +93,8 @@ Use English file and folder names, for example:
 - `output/curriculum-analysis.md`
 - `output/learning-blueprint.md`
 - `output/curriculum-map.md`
+- `output/curriculum-plan.html` (Primaria, Bachillerato, Media General, and Secundaria)
+- `output/pedagogical-objectives.html` (Primaria only)
 - `output/drafts/lesson-01.md`
 - `output/lessons/lesson-01.html`
 - `output/verification-report.md`
@@ -117,4 +121,4 @@ pages for language, section names, and counts defined by the preschool skill's o
 - Preserve intermediate artifacts so the user can inspect the design process.
 - Reuse details and approvals already provided for the current plan. Ask about missing inputs during intake and obtain the teacher's decision at each approval step.
 - Run verification before delivering results; fix critical issues.
-- Every primaria and bachillerato lesson includes the mandatory "Antes de clase" section with a video placeholder and preparation material.
+- Every primaria and bachillerato lesson includes «Antes de clase (videos)» with lesson videos or a reserved space and preparation material. Use the nine sections defined by the planner, ending with «5. Cierre y reflexión» and «Observación docente».

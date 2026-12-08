@@ -12,14 +12,26 @@ Create Moodle-compatible lessons that reduce cognitive load while increasing eng
 For an Autung primaria or bachillerato momento:
 
 1. Read `output/curriculum-map.md` and follow its lesson order. For every planned number, format `output/drafts/lesson-NN.md` as `output/lessons/lesson-NN.html` in the same momento's output folder. Return missing or incomplete drafts to `autung-curriculum-planner` before formatting that lesson.
-2. Use the matching draft as the content source. Apply the Moodle template, cards and readable layout while preserving the objective, explanations, examples, activities, sequence, supports and learning path. Use these exact canonical section headings, in this order, each exactly once: «Antes de clase», «Objetivos», «Materiales», «Conexión con el mundo real», «Introducción técnica», «Exploración guiada», «Desafío práctico», «Camino de aprendizaje», «Observación docente». Do not add other section headings or use other titles for these sections.
+2. Use the draft as the content source and [the complete Autung HTML template](assets/templates/full-lesson-template.html) as the visual and structural source. Preserve the objectives, explanations, activities, evidence, reflection and teacher indicators. Render these nine sections exactly once, in order:
+
+   1. `Antes de clase (videos)`
+   2. `Objetivos`
+   3. `Materiales`
+   4. `1. Conexión con el mundo real`
+   5. `2. Introducción técnica`
+   6. `3. Exploración guiada`
+   7. `4. Desafío práctico`
+   8. `5. Cierre y reflexión`
+   9. `Observación docente`
+
+   Use one `h2` per section and one `h1` for the lesson title. In cards 1–5 the number inside the heading appears in a separate badge. The number and heading text together are the canonical title. Keep other labels and differentiated routes inside their parent section.
 3. Retain multimedia and block representations, including labels, values, order and nesting. Escape Python as needed for HTML so the displayed code, indentation, identifiers and comments match the draft exactly.
 4. Render the learner's assessment prompt, criteria and expected evidence alongside the activity. Carry the teacher indicators into «Observación docente». If the layout cannot accommodate the lesson without losing substance, return it to the planner for revision.
 5. Check each formatted page against its draft and the nine canonical sections. Pass the complete set to `autung-verification` for the momento verdict.
 
 For a diagram-based draft, keep the page/figure reference beside the step that uses it. Retain the supplied diagram or direct learners to the figure in the supplied document. Keep labels legible and describe the relevant terminals and path in Spanish using their printed identifiers. Preserve the materials quantities, values and units, the worked example, the practice task and what learners must submit. Keep any unresolved build restriction visible at the affected step. If an endpoint, material specification or program mapping needed for the task is unsupported, return that step to the planner. Fit this content into the existing cards and section limits.
 
-For standalone Moodle requests, analyze the supplied content, identify objectives, simplify the language for the audience and build the lesson and aligned teacher tools using the same templates and references. Always include the «Antes de clase» section with a video placeholder and preparation material. Autung Preescolar momentos use `preescolar-ui` for the cuento and two rotating-station activities in place of this workflow.
+For standalone Moodle requests, analyze the supplied content, identify objectives, simplify the language for the audience and build the lesson and aligned teacher tools using the same templates and references. Always include «Antes de clase (videos)» with the supplied lesson videos or a labeled space when none is supplied, and the preparation material. Autung Preescolar momentos use `preescolar-ui` for the cuento and two rotating-station activities in place of this workflow.
 
 ## Required references
 
@@ -38,8 +50,6 @@ Consult when needed:
 
 ## Output
 
-Produce Moodle-ready HTML using:
+Fill the named slots in the full template to produce an HTML fragment for Moodle or TinyMCE. The root wrapper contains the title bar followed by the nine section cards. Fill the content slots with the lesson’s own HTML. Use the relevant components inside the cards for videos, materials, examples, steps, figures, tables and callouts. Use the teacher checklist component for the indicators inside «Observación docente».
 
-- assets/templates/full-lesson-template.html
-- assets/components/*
-- assets/checklists/teacher-checklist.html
+Use lesson-specific media only. When videos are supplied, repeat the responsive video component with a meaningful title for every video. When no video is supplied, include a visible labeled space such as «Espacio reservado para el video de preparación», without an iframe. Remove unused optional markup and all template tokens before handoff.

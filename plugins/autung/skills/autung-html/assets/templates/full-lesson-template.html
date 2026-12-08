@@ -1,20 +1,82 @@
-<div>
-  {{main_container}}
+<div lang="es" style="font-family: 'Plus Jakarta Sans', 'Nunito', 'Segoe UI', system-ui, -apple-system, sans-serif; max-width: 1024px; margin: 0 auto; padding: 24px; line-height: 1.65; font-size: 15px; color: #045f63; background-color: #f0fdfd; background-image: radial-gradient(rgba(19, 128, 138, 0.14) 1.5px, transparent 1.5px); background-size: 24px 24px; border-radius: 28px; border: 2px solid rgba(18, 201, 204, 0.35); box-sizing: border-box;">
+  <div style="background: linear-gradient(135deg, #02383b 0%, #045f63 65%, #13808a 100%); color: #ffffff; padding: 42px 30px; border-radius: 24px; box-shadow: 0 20px 40px rgba(4, 95, 99, 0.22); margin-bottom: 30px; text-align: center; border: 3px solid rgba(255, 223, 64, 0.35);">
+    <div style="display: inline-block; background: rgba(2, 56, 59, 0.65); color: #ffdf40; border: 1px solid rgba(18, 201, 204, 0.5); border-radius: 999px; padding: 6px 18px; font-size: 12px; font-weight: 800; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 14px;">
+      Autung School • {{module}}
+    </div>
+    <h1 style="margin: 0 0 18px; font-size: 32px; font-weight: 800; color: #ffffff; letter-spacing: -0.02em;">{{lesson_title}}</h1>
+    <div style="display: inline-block; background: #ffdf40; color: #045f63; font-weight: 800; border-radius: 50px; padding: 10px 26px; box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);">
+      🕒 {{duration}}
+    </div>
+  </div>
 
-  {{header}}
+  <section style="background: #ffffff; border-top: 6px solid #13808a; border-radius: 24px; padding: 26px; margin-bottom: 30px; box-shadow: 0 12px 30px -10px rgba(4, 95, 99, 0.1); border-left: 8px solid #13808a;">
+    <h2 style="color: #045f63; margin: 0 0 16px; font-size: 24px; font-weight: 800;">Antes de clase (videos)</h2>
+    {{videos_or_reserved_space}}
+    {{preparation}}
+  </section>
 
-  {{pre_class}}
+  <section style="background: #ffffff; border-top: 6px solid #12c9cc; border-radius: 24px; padding: 26px; margin-bottom: 30px; box-shadow: 0 12px 30px -10px rgba(4, 95, 99, 0.1);">
+    <h2 style="color: #045f63; margin: 0 0 16px; font-size: 24px; font-weight: 800;">Objetivos</h2>
+    <ul style="font-size: 15px; line-height: 1.75;">
+      {{objective_items}}
+    </ul>
+  </section>
 
-  {{objectives}}
+  <section style="background: #ffffff; border-top: 6px solid #045f63; border-radius: 24px; padding: 26px; margin-bottom: 30px; box-shadow: 0 12px 30px -10px rgba(4, 95, 99, 0.1);">
+    <h2 style="color: #045f63; margin: 0 0 16px; font-size: 24px; font-weight: 800;">Materiales</h2>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(190px, 100%), 1fr)); gap: 20px;">
+      {{material_cards}}
+    </div>
+  </section>
 
-  {{materials}}
+  <section style="background: #ffffff; border-top: 6px solid #12c9cc; border-radius: 24px; padding: 26px; margin-bottom: 30px; box-shadow: 0 12px 30px -10px rgba(4, 95, 99, 0.1);">
+    <h2 style="color: #045f63; margin: 0 0 16px; font-size: 24px; font-weight: 800; display: flex; align-items: center; gap: 15px;">
+      <span style="display: flex; align-items: center; justify-content: center; flex: 0 0 48px; height: 48px; border-radius: 16px; background: #045f63; color: #ffdf40; font-weight: 800; font-size: 20px;">1.</span>
+      <span>Conexión con el mundo real</span>
+    </h2>
+    {{real_world_connection}}
+  </section>
 
-  {{real_world}}
+  <section style="background: #ffffff; border-top: 6px solid #045f63; border-radius: 24px; padding: 26px; margin-bottom: 30px; box-shadow: 0 12px 30px -10px rgba(4, 95, 99, 0.1);">
+    <h2 style="color: #045f63; margin: 0 0 16px; font-size: 24px; font-weight: 800; display: flex; align-items: center; gap: 15px;">
+      <span style="display: flex; align-items: center; justify-content: center; flex: 0 0 48px; height: 48px; border-radius: 16px; background: #045f63; color: #ffdf40; font-weight: 800; font-size: 20px;">2.</span>
+      <span>Introducción técnica</span>
+    </h2>
+    {{technical_introduction}}
+  </section>
 
-  {{sections}}
+  <section style="background: #ffffff; border-top: 6px solid #12c9cc; border-radius: 24px; padding: 26px; margin-bottom: 30px; box-shadow: 0 12px 30px -10px rgba(4, 95, 99, 0.1);">
+    <h2 style="color: #045f63; margin: 0 0 16px; font-size: 24px; font-weight: 800; display: flex; align-items: center; gap: 15px;">
+      <span style="display: flex; align-items: center; justify-content: center; flex: 0 0 48px; height: 48px; border-radius: 16px; background: #045f63; color: #ffdf40; font-weight: 800; font-size: 20px;">3.</span>
+      <span>Exploración guiada</span>
+    </h2>
+    {{guided_exploration}}
+  </section>
 
-  {{learning_path}}
+  <section style="background: #ffffff; border-top: 6px solid #ffdf40; border-radius: 24px; padding: 26px; margin-bottom: 30px; box-shadow: 0 12px 30px -10px rgba(4, 95, 99, 0.1);">
+    <h2 style="color: #045f63; margin: 0 0 16px; font-size: 24px; font-weight: 800; display: flex; align-items: center; gap: 15px;">
+      <span style="display: flex; align-items: center; justify-content: center; flex: 0 0 48px; height: 48px; border-radius: 16px; background: #045f63; color: #ffdf40; font-weight: 800; font-size: 20px;">4.</span>
+      <span>Desafío práctico</span>
+    </h2>
+    {{practical_challenge}}
+  </section>
 
-  {{teacher_checklist}}
+  <section style="background: #ffffff; border-top: 6px solid #13808a; border-radius: 24px; padding: 26px; margin-bottom: 30px; box-shadow: 0 12px 30px -10px rgba(4, 95, 99, 0.1);">
+    <h2 style="color: #045f63; margin: 0 0 16px; font-size: 24px; font-weight: 800; display: flex; align-items: center; gap: 15px;">
+      <span style="display: flex; align-items: center; justify-content: center; flex: 0 0 48px; height: 48px; border-radius: 16px; background: #045f63; color: #ffdf40; font-weight: 800; font-size: 20px;">5.</span>
+      <span>Cierre y reflexión</span>
+    </h2>
+    <div style="background: rgba(255, 223, 64, 0.22); border: 2px dashed #045f63; border-radius: 18px; padding: 20px; margin: 20px 0 0;">
+      <h3 style="margin: 0 0 10px; font-size: 18px;">Para reflexionar</h3>
+      {{reflection}}
+    </div>
+    <div style="background: linear-gradient(135deg, #02383b 0%, #045f63 65%, #13808a 100%); color: #ffffff; border-radius: 24px; padding: 26px; margin-top: 20px; border: 2px solid #ffdf40;">
+      {{closing_summary}}
+    </div>
+  </section>
 
+  <section style="background: #02383b; border-radius: 24px; padding: 35px 30px; margin-top: 30px; color: #ffffff; border: 2px solid #12c9cc;">
+    <h2 style="color: #ffffff; text-align: center; font-size: 24px; margin: 0 0 16px; font-weight: 800;">Observación docente</h2>
+    {{teacher_indicators}}
+  </section>
 </div>

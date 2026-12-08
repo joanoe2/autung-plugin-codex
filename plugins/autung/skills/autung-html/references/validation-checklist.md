@@ -1,15 +1,10 @@
-# Final Validation
+# Validación final del HTML
 
-Verify:
-
-- Header present.
-- Objectives included.
-- Materials use cards.
-- Multimedia preserved.
-- Reflection prompts included.
-- Closure included.
-- Teacher checklist included.
-- Moodle compatibility maintained.
-- Every text color is paired with a background that keeps it readable (no light text — e.g. `white`, `#fff` — without a dark background on the same or ancestor element). Check `<pre>`/code blocks specifically.
-- Root container, every `<pre>` and every `<code>` declare `font-family: Poppins, sans-serif`; no other font family appears.
-- Every color in a `style` attribute appears in the closed palette of `references/design-system.md`.
+- El título, el módulo y la duración encabezan el fragmento.
+- El fragmento tiene las nueve secciones del skill, en orden. Las cinco tarjetas numeradas muestran su distintivo dentro del encabezado. El cierre y la reflexión comparten la tarjeta 5.
+- «Antes de clase (videos)» contiene los videos de la lección o un espacio reservado visible y el material de preparación.
+- Los materiales usan tarjetas. Los ejemplos, el desafío, su evidencia y sus criterios se conservan.
+- Las figuras tienen texto alternativo y los videos tienen título. La lección usa los recursos correspondientes al tema.
+- La tarjeta oscura «Observación docente» contiene los indicadores del borrador.
+- El contenedor declara la familia del sistema visual, los bloques de código son legibles y los colores en línea pertenecen a la paleta. Revisa el contraste sobre fondos sólidos y degradados.
+- El fragmento queda listo para pegar en Moodle, con estilos en línea y todos los campos de la plantilla resueltos.

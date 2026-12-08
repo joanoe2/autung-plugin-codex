@@ -8,7 +8,7 @@ Runs the five-step Autung pipeline from `AGENTS.md`:
 
 1. **Decompose** — analyzes symbols, concepts, prerequisites and circuit details (`autung-curriculum-decomposer`).
 2. **Design** — adapts sequence, scaffolding and evidence to the learners (`autung-psychopedagogy-designer`).
-3. **Plan + draft** — writes `curriculum-map.md` and numbered lessons one at a time (`autung-curriculum-planner`).
+3. **Plan + draft** — writes `curriculum-map.md` and renders `curriculum-plan.html` with the template for the educational level. Primaria also gets a separate `pedagogical-objectives.html` page. The planner then writes numbered lessons one at a time (`autung-curriculum-planner`).
 4. **Format for Moodle** — converts drafts to `lessons/lesson-NN.html` (`autung-html`).
 5. **Judge** — issues `verification-report.md` before delivery (`autung-verification`).
 
@@ -20,7 +20,7 @@ Bundled under `skills/` (one folder per skill, standard `SKILL.md`):
 
 - `autung-curriculum-decomposer`
 - `autung-psychopedagogy-designer`
-- `autung-curriculum-planner`
+- `autung-curriculum-planner` (includes the planning and objectives templates in `assets/` and their guide in `references/`)
 - `autung-html` (includes `assets/` + `references/`)
 - `autung-verification`
 - `preescolar-ui` (includes `assets/` + `references/`)

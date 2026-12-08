@@ -1,0 +1,125 @@
+<div lang="es" style="font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; max-width: 1024px; margin: 0 auto; color: #2a2a2a; line-height: 1.6;">
+  <header style="background: linear-gradient(135deg, #075e62, #0a797d); color: #ffffff; border-radius: 12px; padding: 24px 28px; margin-bottom: 22px; border-bottom: 5px solid #12c9cc; box-shadow: 0 4px 12px rgba(18, 201, 204, 0.3);">
+    <h1 style="font-size: 26px; margin: 0 0 8px;">{{titulo_proyecto}}</h1>
+    <p style="font-size: 15px; margin: 0;">{{subtitulo}}</p>
+  </header>
+
+  <div role="region" aria-label="Matriz de planificación" tabindex="0" style="overflow-x: auto; border-radius: 10px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08); margin-bottom: 16px;">
+    <table style="width: 100%; min-width: 720px; border-collapse: collapse; font-size: 14px; text-align: left;">
+      <caption style="background: #0a7275; color: #ffffff; padding: 14px 16px; font-size: 20px; font-weight: 700; text-align: left;">📅 Planificación · {{ambito}}</caption>
+      <thead>
+        <tr style="background: #12c9cc; color: #02383b;">
+          <th scope="col" style="padding: 12px 14px;">Tema generador</th>
+          <th scope="col" style="padding: 12px 14px;">Tejido temático</th>
+          <th scope="col" style="padding: 12px 14px;">Referentes teóricos-prácticos</th>
+          <th scope="col" style="padding: 12px 14px;">Estrategias metodológicas</th>
+          <th scope="col" style="padding: 12px 14px;">Instrumento de medición</th>
+        </tr>
+      </thead>
+      <tbody>
+        <!-- Inicio de fila repetible de planificación -->
+        <tr style="background: #f0fdfd; vertical-align: top;">
+          <td style="padding: 12px 14px; border-bottom: 1px solid #d7f5f5;">{{tema_generador}}</td>
+          <td style="padding: 12px 14px; border-bottom: 1px solid #d7f5f5;">{{tejido_tematico}}</td>
+          <td style="padding: 12px 14px; border-bottom: 1px solid #d7f5f5;">{{referentes_teoricos_practicos}}</td>
+          <td style="padding: 12px 14px; border-bottom: 1px solid #d7f5f5;">{{estrategias_metodologicas}}</td>
+          <td style="padding: 12px 14px; border-bottom: 1px solid #d7f5f5;">{{instrumento_medicion}}</td>
+        </tr>
+        <!-- Fin de fila repetible de planificación -->
+      </tbody>
+    </table>
+  </div>
+
+  <dl style="background: #f0fdfd; border-radius: 10px; padding: 16px 20px; margin: 0 0 12px; border-left: 4px solid #12c9cc; font-size: 14px;">
+    <dt style="font-weight: 700;">🛠️ Herramientas</dt>
+    <dd style="margin: 0 0 8px;">{{herramientas}}</dd>
+    <dt style="font-weight: 700;">🌍 Contexto</dt>
+    <dd style="margin: 0 0 8px;">{{contexto}}</dd>
+    <dt style="font-weight: 700;">🎯 Objetivos de {{area_o_curso}}</dt>
+    <dd style="margin: 0 0 8px;">{{objetivos_area}}</dd>
+    <dt style="font-weight: 700;">📦 Proyecto</dt>
+    <dd style="margin: 0;">{{proyecto}}</dd>
+  </dl>
+  <p style="font-size: 13px; color: #0a7275; text-align: right; margin: 0 0 24px;">{{periodo_y_nivel}}</p>
+
+  <section style="background: linear-gradient(135deg, #ecfdf5, #d1fae5); border-radius: 20px; padding: 20px;">
+    <header style="background: linear-gradient(135deg, #075e62, #0e7490); border-radius: 20px; color: #ffffff; text-align: center; padding: 26px 22px; margin-bottom: 22px; box-shadow: 0 6px 16px rgba(18, 201, 204, 0.3);">
+      <h2 style="font-size: 26px; color: #ffffff; margin: 0 0 8px;">📋 Planificación del curso</h2>
+      <p style="font-size: 15px; margin: 0;">{{resumen_alcance}}</p>
+    </header>
+
+    <!-- Inicio de bloque repetible por área -->
+    <section style="margin-bottom: 20px;">
+      <h3 style="background: #12c9cc; border-radius: 14px; padding: 14px 20px; color: #02383b; text-align: center; font-size: 21px; margin: 0 0 16px;">{{area_o_bloque}}</h3>
+
+      <div style="background: #ffffff; border-top: 5px solid #12c9cc; border-radius: 16px; padding: 20px; margin-bottom: 16px;">
+        <h4 style="color: #075e62; margin: 0 0 10px; font-size: 18px;">🎯 Objetivo general</h4>
+        <p style="margin: 0;">{{objetivo_general}}</p>
+      </div>
+
+      <div style="background: #ffffff; border-top: 5px solid #12c9cc; border-radius: 16px; padding: 20px; margin-bottom: 16px;">
+        <h4 style="color: #075e62; margin: 0 0 10px; font-size: 18px;">📋 Competencias</h4>
+        <ul style="margin: 0; padding-left: 22px;">
+          {{lista_competencias}}
+        </ul>
+      </div>
+
+      <div style="background: #ffffff; border-top: 5px solid #12c9cc; border-radius: 16px; padding: 20px; margin-bottom: 16px;">
+        <h4 style="color: #075e62; margin: 0 0 10px; font-size: 18px;">📊 Indicadores</h4>
+        <ul style="margin: 0; padding-left: 22px;">
+          {{lista_indicadores}}
+        </ul>
+      </div>
+
+      <div style="background: #ffffff; border-top: 5px solid #f59e0b; border-radius: 16px; padding: 20px; margin-bottom: 16px;">
+        <h4 style="color: #854d0e; margin: 0 0 10px; font-size: 18px;">🔧 Instrumentos de evaluación</h4>
+        <!-- Inicio de tarjeta repetible por instrumento -->
+        <div style="background: #fff8e1; border-left: 5px solid #f59e0b; border-radius: 0 12px 12px 0; padding: 15px 18px; margin-bottom: 12px;">
+          <h5 style="margin: 0 0 6px; font-size: 16px;">{{nombre_instrumento}}</h5>
+          <p style="margin: 0 0 8px;">{{aplicacion_y_evidencia}}</p>
+          {{criterios_y_forma_de_registro}}
+        </div>
+        <!-- Fin de tarjeta repetible por instrumento -->
+      </div>
+
+      <div style="background: #ffffff; border-top: 5px solid #12c9cc; border-radius: 16px; padding: 20px;">
+        <h4 style="color: #075e62; margin: 0 0 10px; font-size: 18px;">📝 Rúbricas</h4>
+        <p style="margin: 0 0 14px;"><strong>Escala de valoración</strong></p>
+        <ul style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(145px, 100%), 1fr)); gap: 10px; list-style: none; margin: 0 0 20px; padding: 0;">
+          <li style="background: #f0fdf4; border: 2px solid #4caf50; border-radius: 12px; padding: 12px; text-align: center;"><strong>Excelente (4)</strong><br>Supera lo esperado</li>
+          <li style="background: #f0f9ff; border: 2px solid #2196f3; border-radius: 12px; padding: 12px; text-align: center;"><strong>Bueno (3)</strong><br>Cumple lo esperado</li>
+          <li style="background: #fffbeb; border: 2px solid #f59e0b; border-radius: 12px; padding: 12px; text-align: center;"><strong>Regular (2)</strong><br>Cumple en parte</li>
+          <li style="background: #fef2f2; border: 2px solid #ef4444; border-radius: 12px; padding: 12px; text-align: center;"><strong>Necesita apoyo (1)</strong><br>Requiere ayuda para demostrarlo</li>
+        </ul>
+        <!-- Inicio de tabla repetible por rúbrica -->
+        <div role="region" aria-label="{{titulo_rubrica}}" tabindex="0" style="overflow-x: auto; margin: 0 0 16px;">
+          <table style="width: 100%; min-width: 720px; border-collapse: collapse; font-size: 14px; text-align: left;">
+            <caption style="font-weight: 700; text-align: left; padding: 0 0 8px;">{{titulo_rubrica}}</caption>
+            <thead>
+              <tr style="color: #263238;">
+                <th scope="col" style="background: #12c9cc; border: 1px solid #b4cfce; padding: 10px;">Criterio</th>
+                <th scope="col" style="background: #dcfce7; border: 1px solid #b4cfce; padding: 10px;">Excelente (4)</th>
+                <th scope="col" style="background: #dbeafe; border: 1px solid #b4cfce; padding: 10px;">Bueno (3)</th>
+                <th scope="col" style="background: #fef3c7; border: 1px solid #b4cfce; padding: 10px;">Regular (2)</th>
+                <th scope="col" style="background: #fee2e2; border: 1px solid #b4cfce; padding: 10px;">Necesita apoyo (1)</th>
+              </tr>
+            </thead>
+            <tbody>
+              <!-- Inicio de fila repetible de rúbrica -->
+              <tr style="background: #ffffff; vertical-align: top;">
+                <th scope="row" style="padding: 10px; border: 1px solid #b4cfce;">{{criterio}}</th>
+                <td style="padding: 10px; border: 1px solid #b4cfce;">{{descriptor_4}}</td>
+                <td style="padding: 10px; border: 1px solid #b4cfce;">{{descriptor_3}}</td>
+                <td style="padding: 10px; border: 1px solid #b4cfce;">{{descriptor_2}}</td>
+                <td style="padding: 10px; border: 1px solid #b4cfce;">{{descriptor_1}}</td>
+              </tr>
+              <!-- Fin de fila repetible de rúbrica -->
+            </tbody>
+          </table>
+        </div>
+        <!-- Fin de tabla repetible por rúbrica -->
+      </div>
+    </section>
+    <!-- Fin de bloque repetible por área -->
+  </section>
+</div>

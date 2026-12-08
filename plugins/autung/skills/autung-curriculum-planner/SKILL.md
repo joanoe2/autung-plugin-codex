@@ -7,8 +7,9 @@ description: >
   yearly planning, curriculum mapping, academic roadmaps, learning pathways,
   competency progression, unit planning, educational programs, robotics clubs,
   extracurricular programs, technology courses, or school-wide STEM initiatives.
-  This skill creates curriculum maps and, in the Autung lesson pipeline, writes
-  the complete Markdown lessons that follow the map.
+  This skill creates curriculum maps and level-specific HTML plans for Primaria,
+  Bachillerato, Media General, and Secundaria. It also creates a pedagogical
+  objectives page for Primaria and writes the Markdown lessons in the Autung pipeline.
 ---
 
 # Curriculum Planner
@@ -17,7 +18,9 @@ description: >
 
 Design the long-term educational roadmap.
 
-For standalone curriculum planning, use the requested scope and the Curriculum Blueprint format below. For a primaria or bachillerato pipeline run, finalize the map and assessments for the momento, then author its lessons. Preescolar momentos use `preescolar-ui` in place of Steps 1–4.
+For standalone curriculum planning, use the requested scope and the Curriculum Blueprint format below. Use the HTML templates from the [planning guide](references/planning-html.md) for the confirmed educational level unless the user specifies another format. Use learner age to adapt the activities.
+
+In the pipeline, finalize the map and assessments, render the HTML artifacts for the level, then author the lessons. Preescolar momentos use `preescolar-ui` in place of Steps 1–4.
 
 ---
 
@@ -464,6 +467,21 @@ When this template is used:
 ## Handoff Package
 
 1. Write `output/curriculum-map.md` in Spanish using the Curriculum Blueprint format above. Within each unit, list the lessons in final teaching order with two-digit numbers starting at 01 for the momento. Link each number to its source chunk, objective, prerequisites and assessment. Retain the competencies, project roadmap, technologies and assigned Informática track where applicable.
-2. Once the map is complete, write one full Spanish Markdown lesson per planned number, in order, at `output/drafts/lesson-NN.md`. Write directly to the learner under these nine headings, spelled exactly and in this order: `Antes de clase`, `Objetivos`, `Materiales`, `Conexión con el mundo real`, `Introducción técnica`, `Exploración guiada`, `Desafío práctico`, `Camino de aprendizaje`, `Observación docente`. `Antes de clase` is mandatory in every lesson: include the video placeholder and preparation material from the blueprint, or write them from the source if the blueprint omits them. Under `Objetivos` give the objective; under `Materiales` the materials for the session; under `Introducción técnica` explain the concept; under `Exploración guiada` work through the source example and guided practice; under `Desafío práctico` give the mapped learner task with its success criteria and expected evidence; under `Camino de aprendizaje` list the ordered steps of the lesson; under `Observación docente` the aligned teacher checklist indicators. Do not add other top-level sections.
-3. For each diagram-based task, direct learners to the exact page and figure. Work through a relevant labeled connection, then give a concrete task, what to record or show, and how to check it against the source. Use the actual BOM quantities, values and units relevant to the activity when supplied. For mixed inputs, connect the hardware example to its verified block stack or Python lines. Keep Python text, indentation, identifiers and comments intact. Preserve block labels, inputs, order, nesting and supplied visuals. A document-only lesson needs no invented program. Write the worked example, timed practice and assessment in full; a list of topics or instructions for a future author is an incomplete draft.
-4. Pass the numbered drafts and map to `autung-html`. All paths above refer to the current momento's output folder; for a multi-momento run, keep each set together.
+2. Use the completed map and [the planning guide](references/planning-html.md) to generate the HTML artifacts in Spanish. Check each artifact against the map and the approved teaching brief.
+   - **Primaria:** Write `output/curriculum-plan.html` with the [Primaria planning template](assets/templates/primary-curriculum-plan-template.html). Include the motivating question, integrative challenge, achievement indicators, usable evaluation instruments, and four-level rubrics. Also write `output/pedagogical-objectives.html` with the [objectives template](assets/templates/pedagogical-objectives-template.html), covering the objectives, challenge, teaching progression, evidence, and teacher reminder.
+   - **Bachillerato, Media General, and Secundaria:** Write `output/curriculum-plan.html` with the [institutional planning template](assets/templates/curriculum-plan-template.html). Include the five-column matrix and the detailed course plan with usable evaluation instruments and four-level rubrics.
+3. Once the map and the applicable HTML artifacts are complete, write one full Spanish Markdown lesson per planned number, in order, at `output/drafts/lesson-NN.md`. Use these nine headings exactly once, in order. The prefixes 1–5 are part of the Markdown heading text.
+
+   1. `Antes de clase (videos)`
+   2. `Objetivos`
+   3. `Materiales`
+   4. `1. Conexión con el mundo real`
+   5. `2. Introducción técnica`
+   6. `3. Exploración guiada`
+   7. `4. Desafío práctico`
+   8. `5. Cierre y reflexión`
+   9. `Observación docente`
+
+   Write directly to the learner in the first eight sections. Put supplied videos and preparation material in «Antes de clase (videos)». When there is no supplied video, reserve a space with a Spanish label and include a short preparation activity. In «Objetivos» state the observable objective and in «Materiales» list the supplies. Use sections 1–3 for the real situation, the concept and a worked example followed by guided practice. In section 4 give the task, expected evidence and success criteria. In section 5 summarize what was learned and ask students to reflect using evidence from the lesson. Put the teacher checklist in «Observación docente». Integrate timed steps and any differentiated routes inside the relevant activity. Use lower heading levels for any subsection.
+4. For each diagram-based task, direct learners to the exact page and figure. Work through a relevant labeled connection, then give a concrete task, what to record or show, and how to check it against the source. Use the actual BOM quantities, values and units relevant to the activity when supplied. For mixed inputs, connect the hardware example to its verified block stack or Python lines. Keep Python text, indentation, identifiers and comments intact. Preserve block labels, inputs, order, nesting and supplied visuals. A document-only lesson needs no invented program. Write the worked example, timed practice and assessment in full; a list of topics or instructions for a future author is an incomplete draft.
+5. Pass the numbered drafts and map to `autung-html`. All paths above refer to the current momento's output folder; for a multi-momento run, keep each set together.
