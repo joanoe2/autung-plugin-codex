@@ -19,7 +19,7 @@ To submit to the public ChatGPT/Codex plugin directory, create a ZIP of the cont
 
 ## What's included and limitations
 
-- Seven bundled skills for source decomposition, learning design, lesson planning, Moodle HTML, verification, observability, and preschool.
+- Six bundled skills for source decomposition, learning design, lesson planning, Moodle HTML, verification, and preschool.
 - Supporting templates, references, and assets for Moodle and preschool lessons.
 - The plugin provides instructions and resources only. It does not include an MCP server, connect to Moodle, or guarantee ChatGPT worker-model routing from the model table.
 - All generated educational content should be in Spanish; code identifiers remain unchanged.

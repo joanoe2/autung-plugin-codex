@@ -1,13 +1,25 @@
-<!-- Pre-Class Card Component -->
-<div style="background: #ffffff; border-left: 8px solid #13808a; border-top: 1px solid rgba(18, 201, 204, 0.3); border-right: 1px solid rgba(18, 201, 204, 0.3); border-bottom: 1px solid rgba(18, 201, 204, 0.3); border-radius: 24px; padding: 26px; margin-bottom: 30px; box-shadow: 0 12px 30px -10px rgba(4, 95, 99, 0.1);">
-    <h3 style="margin-top: 0; color: #045f63; font-size: 22px; font-weight: 800;">
+<!-- Pre-Class Card Component: mandatory section "Antes de clase" -->
+<div style="background: #f3e5f5; border-left: 5px solid #9c27b0; border-radius: 0 16px 16px 0; padding: 20px; margin-bottom: 30px;">
+    <h3 style="margin-top:0; color:#7b1fa2;">
         Antes de clase
     </h3>
-    <p style="font-size: 15px; line-height: 1.65; color: #13808a;">
-        Si tienes ganas, repasa estos materiales antes de clase. No es obligatorio, pero te ayudará a empezar con seguridad. ✨
+
+    <p style="font-size: 15px; line-height: 1.6;">
+        🎥 Revisá este material antes de la clase. Te ayudará a aprovechar mejor la práctica. ✨
     </p>
-    {{media}}
-    <ul style="font-size: 15px; line-height: 1.75; background: #f0fdfd; padding: 18px 22px 18px 36px; border-radius: 16px; border: 1px solid rgba(18, 201, 204, 0.35); margin-bottom: 0;">
+
+    <div style="background:white; border-radius:12px; padding:15px; margin:15px 0; text-align:center; border:2px dashed #9c27b0;">
+        <div style="font-size: 40px; margin-bottom: 10px;">▶️</div>
+        <p style="margin:0; font-size: 13px; color:#7b1fa2; font-weight:bold;">
+            {{video_path}}
+        </p>
+        <p style="margin:5px 0 0 0; font-size: 12px; color:#666;">
+            Reemplazá este placeholder por el video de pre-clase.
+        </p>
+    </div>
+
+    <h4 style="color:#7b1fa2; margin-bottom: 10px;">📚 Material de consulta</h4>
+    <ul style="font-size: 15px; line-height: 1.6;">
         {{items}}
     </ul>
 </div>

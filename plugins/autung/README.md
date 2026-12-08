@@ -4,14 +4,13 @@ ChatGPT/Codex plugin that transforms source code, circuits, schematics and techn
 
 ## What it does
 
-Runs the six-step Autung pipeline from `AGENTS.md`:
+Runs the five-step Autung pipeline from `AGENTS.md`:
 
-1. **Observability** — opens run logs in `logs/` (`autung-observability`).
-2. **Decompose** — analyzes symbols, concepts, prerequisites and circuit details (`autung-curriculum-decomposer`).
-3. **Design** — adapts sequence, scaffolding and evidence to the learners (`autung-psychopedagogy-designer`).
-4. **Plan + draft** — writes `curriculum-map.md` and numbered lessons one at a time; adds an in-class formative checkpoint after each pair of lessons (02, 04, 06, ...) without adding sessions.
-5. **Format for Moodle** — converts drafts to `lessons/lesson-NN.html` (`autung-html`).
-6. **Judge** — issues `verification-report.md` before delivery (`autung-verification`).
+1. **Decompose** — analyzes symbols, concepts, prerequisites and circuit details (`autung-curriculum-decomposer`).
+2. **Design** — adapts sequence, scaffolding and evidence to the learners (`autung-psychopedagogy-designer`).
+3. **Plan + draft** — writes `curriculum-map.md` and numbered lessons one at a time (`autung-curriculum-planner`).
+4. **Format for Moodle** — converts drafts to `lessons/lesson-NN.html` (`autung-html`).
+5. **Judge** — issues `verification-report.md` before delivery (`autung-verification`).
 
 Preescolar (3–5 años) uses `preescolar-ui` instead of steps 1–4: one cuento + two weekly rotating stations.
 
@@ -19,7 +18,6 @@ Preescolar (3–5 años) uses `preescolar-ui` instead of steps 1–4: one cuento
 
 Bundled under `skills/` (one folder per skill, standard `SKILL.md`):
 
-- `autung-observability`
 - `autung-curriculum-decomposer`
 - `autung-psychopedagogy-designer`
 - `autung-curriculum-planner`
