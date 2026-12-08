@@ -11,7 +11,7 @@ Check appropriate Spanish, exact section names and order, and section counts. Fo
 
 ## When to Run
 
-Run once per momento, after all its HTML lessons are ready and before delivery. For Preescolar, run after the three `preescolar-ui` deliverables exist.
+Run once per momento, after all its HTML lessons and checkpoints are ready and before delivery. For Preescolar, run after the three `preescolar-ui` deliverables exist.
 
 ## Verification Report
 
@@ -22,7 +22,7 @@ Write one Spanish report at `output/verification-report.md`. For several momento
 ### 1. Language
 
 - Every educational text (instructions, headings, questions, assessment wording) is in Spanish.
-- The vocabulary and sentence complexity fit the learners' age and grade from the approved plan.
+- The vocabulary and sentence complexity fit the learners' age and grade from the approved plan. For autonomous Primaria and secondary lessons, check that the wording defines unfamiliar terms and clearly names each action and expected result.
 - Code snippets, identifiers, and comments inside code blocks keep their original language.
 
 ### 2. Section Names and Order (Primaria and Bachillerato)
@@ -51,6 +51,10 @@ In Markdown, the numeric prefixes 1–5 are part of the headings. In HTML, read 
 - Follow [the Moodle design system](../autung-html/references/design-system.md) for the font stack and code font. The root declares the lesson stack. Code uses the approved monospace font.
 - Every inline color, including gradient and shadow colors, belongs to the palette. Ignore whitespace inside `rgba()` when comparing values.
 
+### Checkpoints de evaluación (Primaria y Secundaria)
+
+Check that each completed pair in the numbered lesson sequence has one checkpoint draft and HTML, and that the activity appears inside «5. Cierre y reflexión» of its even-numbered lesson. Use the same age-appropriate Spanish and HTML font/palette checks as for the lessons. In the checkpoint draft and standalone HTML, check for the title naming both lessons and the three headings in order: «Actividades», «Respuestas y retroalimentación», «Próximo paso». Count those headings only on the checkpoint page. Include checkpoint findings in the same report.
+
 ### Preescolar
 
 For `cuento.html`, `actividad-semana1.html`, and `actividad-semana2.html`, check the language as above, and check the section names and counts defined in `skills/programs/preescolar-ui/SKILL.md`. Nothing else.
@@ -66,6 +70,7 @@ For `cuento.html`, `actividad-semana1.html`, and `actividad-semana2.html`, check
 
 - Veredicto: PASS / FAIL
 - Lecciones aprobadas: X / Y
+- Checkpoints aprobados: X / Y (cuando corresponda)
 
 ## Hallazgos
 
@@ -81,5 +86,5 @@ For `cuento.html`, `actividad-semana1.html`, and `actividad-semana2.html`, check
 
 - Verdict PASS when every check passes. Otherwise FAIL.
 - Each finding names the file, the section name, count, phrase, font or color that failed, and the required correction.
-- Route each finding to the stage that produced it: planner for `drafts/`; HTML formatter (`autung-html`) for `lessons/*.html` section names, order, counts, rendered language, font or palette; `preescolar-ui` for Preescolar.
+- Route each finding to the stage that produced it: planner for lesson and checkpoint drafts, including missing checkpoint pairs in the schedule; HTML formatter (`autung-html`) for lesson and checkpoint HTML, including placement, section names, order, counts, rendered language, font or palette; `preescolar-ui` for Preescolar.
 - Return every FAIL to its stage, regenerate the affected artifacts, and rerun these checks on the affected lessons before delivery.

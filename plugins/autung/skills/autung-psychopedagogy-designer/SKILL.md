@@ -161,19 +161,19 @@ When designing a standard Autung unit (see `autung-curriculum-planner`'s Standar
 
 ## 4. Flipped Classroom Design
 
-Plan the in-class experience and reflection. Include pre-class preparation when it serves the objective and is feasible for the age group.
+Design each Primaria, Bachillerato, Media General, and Secundaria session for students to complete without live instruction. Put explanations, demonstrations, reminders and feedback into the learning resources. Size the sequence and supports to the learner's age, available resources and agreed time.
 
 ### Pre-Class
 
-Students discover.
+Introduce the key idea in a short reading and a prompt to activate prior knowledge. Connect supplied videos to a specific observation or question. Include written preparation that works without video.
 
 ### In-Class
 
-Students build.
+Move from a worked example with an observable result to guided steps and then to a challenge. For each lesson, identify a likely error or misconception, how the learner would notice it and a way to confirm the correction. Plan hints that move from noticing a relevant detail to trying a strategy and completing part of an example. Include a quick self-check so learners can decide whether to continue. If a physical action needs adult supervision, plan an independent way to practice the same objective through a supported simulation, a diagram, or supplied observations.
 
 ### Post-Class
 
-Students reflect.
+Have students compare their evidence with a model answer, checklist or rubric, then explain one choice or correction in their own words.
 
 ---
 
@@ -334,8 +334,10 @@ Good:
 
 For an Autung primaria or bachillerato momento, read `output/curriculum-analysis.md` and save the blueprint above in Spanish as `output/learning-blueprint.md` in the same momento's output folder. Preescolar momentos use `preescolar-ui` in place of Steps 1–4. For standalone design, use the learner profile and material supplied with the request.
 
-Under Learning Progression, propose an ordered sequence tied to the analyzed chunks, objectives and prerequisites. Explain how the instructions, scaffolding, timing and expected independence suit the learners' age. Mark pre-class work only in lessons where it is planned.
+Under Learning Progression, propose an ordered sequence tied to the analyzed chunks, objectives and prerequisites. Explain how the instructions, scaffolding, timing and expected independence suit the learners' age. For each lesson, identify what students read or watch beforehand and what they will check on their own at the end.
+
+For robotics and electronics sequences that combine hardware and software, use the analysis to reserve blocks of time for both circuit work and programming. From code, plan assembly and inspection with confirmed wiring and materials. With an already assembled setup, plan inspection, testing or assembly of an available part within the agreed scope. From a circuit, plan how learners will turn a supported behavior into an algorithm, implement it in the agreed environment and check the result. For each activity, identify its lesson number, minutes, prerequisites, resources and observable evidence. Include a check that connects a documented input, output or command to an expected result. If implementation details are pending, keep the affected operation pending and use a supported interim activity such as tracing the algorithm with expected inputs and outputs. Fit this work and the checkpoints within the agreed schedule.
 
 For diagram-based lessons, use the confirmed figure labels, connections and available materials from the analysis. For example, primaria learners can match a pictured part to its materials entry and follow a labeled wire with a finger. Older learners can annotate both terminals of a net and justify a component choice using its listed value. When a program accompanies the document, have learners relate a confirmed connection to the relevant block or line. Choose an assessment that captures the action, such as an annotated figure with the endpoints a learner must identify. Adapt the support to the class time and equipment. Where a technical question is pending, design practice and assessment around confirmed parts of the circuit and carry the restriction into the planner handoff.
 
-Under Assessment Plan, give each proposed lesson an observable action or product and a success criterion aligned with its objective. Pass this sequence and evidence, together with the competencies, project, differentiation and gamification choices, to `autung-curriculum-planner`.
+Under Assessment Plan, give each proposed lesson an observable action or product and a success criterion aligned with its objective. State how the learner can check their own result and what they can try next. Plan an evaluation checkpoint after each completed pair of numbered lessons in the momento (02, 04, 06, and so on). Identify an observable outcome from each lesson, the evidence students can produce independently, and the time available within the second lesson. For each checkpoint, identify what learners who miss a criterion can review and how they can demonstrate the same learning in a new attempt. Fit recovery into the planned practice time. Pass this sequence and evidence, together with the competencies, project, differentiation and gamification choices, to `autung-curriculum-planner`.

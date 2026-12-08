@@ -1,6 +1,6 @@
 # Assessment Guidelines
 
-Teacher indicators must be:
+Write indicators students can apply to their own work in «Observación docente». An observer may use the same criteria. Each indicator must be:
 
 - Observable.
 - Specific.
@@ -12,4 +12,4 @@ Avoid:
 
 Prefer:
 
-✅ "Connects the servo motor correctly without assistance."
+✅ «Comprueba que ambos extremos de cada cable coincidan con los rótulos del diagrama. Marca las conexiones que coincidan y anota cualquier diferencia antes de continuar».

@@ -46,6 +46,20 @@ Open the original document and visually inspect each relevant figure, zooming or
 
 Never fill missing pins, component values, ratings, supply voltages or program behavior from a typical build. If ambiguity makes an activity unsafe or prevents its objective, ask a focused question identifying the exact figure, label or BOM entry and the fact needed. Hold the dependent connection, power-up or test. Carry forward the confirmed evidence for activities that can proceed safely, such as tracing a different net on paper.
 
+### Circuit and programming opportunities
+
+For robotics or electronics projects that combine hardware and software, record the source type and the practical work it supports in `curriculum-analysis.md`:
+
+- **Code:** Map the configured inputs and outputs to the components and observable behaviors the code actually names. Identify suitable assembly, inspection and test activities. Confirm the board, wiring, power and parts needed for any build from the provided evidence or with the requester.
+- **Circuit:** Use confirmed connections to identify inputs, outputs and possible tasks learners can program. Identify the agreed language or block environment and the references needed for implementation. When specific blocks, APIs or operating values are unknown, pass along an algorithm or pseudocode activity and name the missing fact before implementation or execution.
+- **Both:** Match relevant connections to blocks or lines and propose an integration check with a known input or command and an observable result.
+
+Record confirmed facts, any complementary design the requester has authorized, and unresolved technical details. Send focused questions to the coordinator and note which practical steps depend on the answers.
+
+### Resources for independent study
+
+Separate author references from material learners can access. For each chunk, record the exact setup and prerequisites, the supplied example that can be reproduced, and the expected observable behavior. Flag unavailable media, missing operating values or instructions that rely on a live demonstration. Take blocking questions to the coordinator during authoring and pass the confirmed details to the designer. Plan around supported activities while any required detail is unresolved.
+
 ### Concepts
 
 Extract:
