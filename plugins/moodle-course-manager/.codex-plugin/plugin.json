@@ -1,0 +1,6 @@
+{
+  "name": "moodle-course-manager",
+  "version": "1.0.0",
+  "description": "Manage Moodle courses and Autung lesson pages through validated Moodle REST operations.",
+  "skills": "./skills/"
+}
